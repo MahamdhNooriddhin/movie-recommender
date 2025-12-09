@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Avatar",
+    "genres": "Action Adventure",
+    "overview": "A marine on an alien planet",
+    "keywords": "alien future soldier",
+    "cast": "Sam Worthington Zoe Saldana",
+    "crew": "James Cameron",
+    "combined": "Action Adventure A marine on an alien planet alien future soldier Sam Worthington Zoe Saldana James Cameron"
+  },
+  {
+    "title": "Titanic",
+    "genres": "Romance Drama",
+    "overview": "A love story on a sinking ship",
+    "keywords": "ship iceberg love",
+    "cast": "Leonardo DiCaprio Kate Winslet",
+    "crew": "James Cameron",
+    "combined": "Romance Drama A love story on a sinking ship ship iceberg love Leonardo DiCaprio Kate Winslet James Cameron"
+  }
+]
